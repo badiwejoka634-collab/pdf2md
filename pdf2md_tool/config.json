@@ -1,0 +1,8 @@
+
+{
+  "default_output_dir": "C:/PDF2MD/Converted",
+  "default_engine": "pymupdf",
+  "log_dir": "C:/Users/<User>/.pdf2md_tool/logs",
+  "ocr_enabled": false,
+  "language": "ru"
+}
