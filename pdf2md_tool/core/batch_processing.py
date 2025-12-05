@@ -4,7 +4,7 @@ from .logger_setup import setup_logger
 from .pdf_to_md import convert_pdf_to_md
 from .pdf_to_md_docling import convert_pdf_docling
 
-def process_directory(src_dir, out_dir, engine="pymupdf"):
+def process_directory(src_dir, out_dir, engine="pymupdf", lang=None):
     """
     Processes all PDF files in a source directory and saves the Markdown output
     to the output directory.
@@ -29,7 +29,7 @@ def process_directory(src_dir, out_dir, engine="pymupdf"):
         try:
             logger.info(f"Converting file: {pdf_path} with engine: {engine}")
             if engine == "docling":
-                convert_pdf_docling(pdf_path, out_dir)
+                convert_pdf_docling(pdf_path, out_dir, lang=lang)
             else:
                 convert_pdf_to_md(pdf_path, out_dir)
             logger.info(f"Successfully converted: {pdf_file}")
